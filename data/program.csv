@@ -1,0 +1,27 @@
+code,name,collegeCode
+BSCS,Bachelor of Science in Computer Science,CCS
+BSIT,Bachelor of Science in Information Technology,CCS
+BSIS,Bachelor of Science in Information Systems,CCS
+BSCpE,Bachelor of Science in Computer Engineering,COE
+BSECE,Bachelor of Science in Electronics & Communications Engineering,COE
+BSEE,Bachelor of Science in Electrical Engineering,COE
+BSME,Bachelor of Science in Mechanical Engineering,COE
+BSCHE,Bachelor of Science in Chemical Engineering,COE
+BSCE,Bachelor of Science in Civil Engineering,COE
+BSMinE,Bachelor of Science in Mining Engineering,COE
+BSEnvE,Bachelor of Science in Environmental Engineering Technology,COE
+BSMetE,Bachelor of Science in Metallurgical Engineering,COE
+BSBio,Bachelor of Science in Biology,CSM
+BSChem,Bachelor of Science in Chemistry,CSM
+BSMath,Bachelor of Science in Mathematics,CSM
+BSPhys,Bachelor of Science in Physics,CSM
+BSStat,Bachelor of Science in Statistics,CSM
+BSEd,Bachelor of Secondary Education,CED
+BSTTE,Bachelor of Science in Technology Teacher Education,CED
+BAEnglish,Bachelor of Arts in English,CASS
+BAPhil,Bachelor of Arts in Philosophy,CASS
+BAPsych,Bachelor of Science in Psychology,CASS
+BSA,Bachelor of Science in Accountancy,CBAA
+BSBA,Bachelor of Science in Business Administration,CBAA
+BSHM,Bachelor of Science in Hotel & Restaurant Management,CBAA
+BSN,Bachelor of Science in Nursing,CON
